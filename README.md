@@ -14,7 +14,7 @@
 
 ## 🌐 Live Website
 
-[![Visit Website](https://img.shields.io/badge/Visit-CampusCare-2563EB?style=for-the-badge)](YOUR_WEBSITE_LINK)
+[![Visit Website](https://img.shields.io/badge/Visit-CampusCare-2563EB?style=for-the-badge)](http://127.0.0.1:5000/)
 
 ## 📖 About the Project
 
